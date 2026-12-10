@@ -2,13 +2,13 @@ package idlebs;
 public class Model {    
     private double point = 0;
     private double pointStat = 0;
-    private double pps = 1;
+    private double pps;
     private int pointGetters = 0;
-    private double cost = 1;
+    private double cost;
     private double getterPower = 1;
-    private double getterPowerCost = 10;
+    private double getterPowerCost;
     private double getterPowerPower = 1;
-    private double getterPowerPowerCost = 100;
+    private double getterPowerPowerCost;
     public void pointsAdd() {
         point += pps;
         pointStat += pps;
